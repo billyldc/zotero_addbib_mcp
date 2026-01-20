@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+.env
+.env.*
+
+.DS_Store
+
+temp_bibitems/
+config.json
+temp_test.py
+dblp_indices.txt
